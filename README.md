@@ -1,4 +1,4 @@
-# 1. Description
+# 1. Description------
 ## PDA pizzeria
 This is a simple PDA application for a pizzeria written in Python. The user might place orders, modify them and print receipts. Directions are provided when the application starts.
 
