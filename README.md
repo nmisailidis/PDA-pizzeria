@@ -105,9 +105,9 @@ Process finished with exit code 0
 
 # 7. Future Improvements
 Some future improvements I keep in mind are:
-* Keep track of orders using a database
-* Make the program flexible by creating a non-stable menu
-* Re-write the program using object-oriented programming
+* Keep track of orders using a database.
+* Make the program flexible by creating a non-stable menu.
+* Re-write the program using object-oriented programming.
   
 # 8. Author
 Nikos Misailidis 
